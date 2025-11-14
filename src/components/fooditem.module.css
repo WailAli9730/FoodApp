@@ -1,0 +1,39 @@
+.con {
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  font-family: Polysans sans-serif;
+  margin: 20px auto;
+}
+.but {
+  background-color: #29bb89;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  font-weight: 600;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  font-size: 14px;
+}
+.im {
+  max-width: 100%;
+  height: auto;
+  top: 0px;
+}
+.itemname {
+  font-size: 20px;
+  font-weight: 600;
+}
+.itemcontent {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+.butcon {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  outline: none;
+}

@@ -1,0 +1,13 @@
+.con {
+  width: 100%;
+
+  border-radius: 8px;
+
+  width: 100%;
+  height: auto;
+  margin-left: 20p;
+  margin-right: 5px;
+  margin-top: 10px;
+  padding: 10px;
+  margin: 0 auto;
+}
